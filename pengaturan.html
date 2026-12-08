@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengaturan - Misi Kata</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gambar">
+
+    <!-- Background Utama -->
+    <div class="bg-latar">
+        <img src="img/halaman-utama.png" alt="Background Anak Sekolah">
+    </div>
+
+    <!-- Karakter Anak-anak (Detektif) -->
+    <div class="karakter-anak-petunjuk">
+        <!-- Perempuan di Kiri -->
+        <img src="img/detektif.perempuan.png" alt="Detektif Perempuan" class="ikon-anak-petunjuk kiri">
+        <!-- Laki-laki di Kanan -->
+        <img src="img/detektif.laki.png" alt="Detektif Laki-laki" class="ikon-anak-petunjuk kanan">
+    </div>
+
+    <!-- Tombol Home -->
+    <a href="index.html" class="btnHomeAtas">
+        <img src="img/ikon-home.png" alt="Home">
+    </a>
+
+    <!-- Konten Pengaturan di Tengah -->
+    <div class="kontenTengah">
+        
+        <!-- Papan Judul -->
+        <div class="papanJudul">
+            <h1 class="judulGame">Pengaturan</h1>
+            <p class="subJudul">Atur Kenyamanan Bermainmu</p>
+        </div>
+
+        <!-- Kotak Pengaturan -->
+        <div class="kotakPengaturan">
+            
+            <div class="itemPengaturan">
+                <div class="teksPengaturan">
+                    <h3>Suara Game</h3>
+                    <p>Nyalakan atau matikan efek suara.</p>
+                </div>
+                <button id="tombolSuaraPengaturan" class="btnSuaraGambar">
+                    <img src="img/suara-bunyi.png" alt="Suara Aktif" id="ikonSuara">
+                </button>
+            </div>
+
+            <hr class="pembatas">
+
+            <div class="itemPengaturan">
+                <div class="teksPengaturan">
+                    <h3>Reset Rekor Skor</h3>
+                    <p>Hapus semua rekor skor tertinggi yang tersimpan.</p>
+                </div>
+                <button id="tombolReset" class="btnAksiPetunjuk btnKembali" style="font-size: 1rem; padding: 10px 20px;">
+                    Hapus Skor
+                </button>
+            </div>
+
+            <hr class="pembatas">
+
+            <div class="itemPengaturan">
+                <div class="teksPengaturan">
+                    <h3>Tentang Aplikasi</h3>
+                    <p>Misi Kata adalah media pembelajaran digital untuk melatih kemampuan mengeja dan menyusun kata. Cocok untuk siswa sekolah dasar.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Tombol Kembali ke Menu Utama -->
+        <div class="areaTombolPetunjuk">
+            <a href="index.html" class="btnAksiPetunjuk btnSiap">Kembali ke Menu Utama</a>
+        </div>
+
+    </div>
+
+    <!-- Pop-up Konfirmasi Hapus Skor -->
+    <div id="overlayKonfirmasiHapus" class="overlayBenar" style="display: none;">
+        <div class="kontenOverlayBenar" style="background: rgba(255,255,255,0.95); padding: 30px 50px; border-radius: 30px; border: 5px solid #FFD166; width: auto; max-width: 90%;">
+            
+            <div class="papanHmm" style="transform: rotate(0deg); margin-bottom: 20px;">
+                <h1>Hapus Skor?</h1>
+            </div>
+
+            <div class="papanPesan" style="border: none; background: transparent; box-shadow: none; text-align: center; margin-bottom: 25px;">
+                <p>Apakah kamu yakin ingin menghapus semua rekor skor?</p>
+            </div>
+
+            <div class="tombolOverlay" style="justify-content: center; gap: 20px;">
+                <button id="btnBatalHapus" class="btnOrenKembali" style="min-width: 120px;">
+                    Batal
+                </button>
+                <button id="btnYaHapus" class="btnHijauLanjut" style="min-width: 120px;">
+                    Ya, Hapus
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pop-up Berhasil Hapus Skor (Tanpa Piala) -->
+    <div id="overlayBerhasilHapus" class="overlayBenar" style="display: none;">
+        <div class="kontenOverlayBenar" style="background: rgba(255,255,255,0.95); padding: 30px 50px; border-radius: 30px; border: 5px solid #FFD166; width: auto; max-width: 90%;">
+            
+            <div class="papanHebat" style="transform: rotate(0deg); margin-bottom: 20px;">
+                <h1>Berhasil!</h1>
+            </div>
+
+            <div class="papanPesan" style="border: none; background: transparent; box-shadow: none; text-align: center; margin-bottom: 25px;">
+                <p>Semua rekor skor telah dihapus.</p>
+            </div>
+
+            <div class="tombolOverlay" style="justify-content: center;">
+                <button id="btnTutupBerhasil" class="btnHijauLanjut" style="min-width: 150px;">
+                    Oke
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

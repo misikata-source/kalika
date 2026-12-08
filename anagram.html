@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anagram - Misi Kata</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-anagram">
+
+    <!-- Background Utama -->
+    <div class="bg-latar">
+        <img src="img/halaman-anagram.png" alt="Background Anagram">
+    </div>
+
+    <!-- Tombol Home -->
+    <a href="index.html" class="btnHomeAtas">
+        <img src="img/ikon-home.png" alt="Home">
+    </a>
+
+    <!-- Skor & Nyawa -->
+    <div class="skorBintangAtas">
+        <img src="img/ikon-bintang.png" alt="Bintang" class="ikonBintang">
+        <span class="angkaSkor" id="skorAnagram">0</span>
+    </div>
+
+    <!-- Papan Judul -->
+    <div class="papanJudulAnagram">
+        <h2>Anagram</h2>
+    </div>
+
+    <!-- Area Soal -->
+    <div class="areaSoalAnagram">
+        <div class="kotakPetunjukAnagram">
+            <p id="teksPetunjukAnagram">Memuat soal...</p>
+        </div>
+
+        <!-- Kotak Huruf Acak (Bisa diklik) -->
+        <div class="areaHurufAcak" id="hurufAcakAnagram">
+            <!-- Huruf akan diisi oleh JS -->
+        </div>
+
+        <!-- Kotak Jawaban (Putus-putus) -->
+        <div class="areaKotakJawabanAnagram" id="kotakJawabanAnagram">
+            <!-- Kotak jawaban akan diisi oleh JS -->
+        </div>
+
+        <!-- Tombol Kontrol -->
+        <div class="areaTombolKontrolAnagram">
+            <button id="btnHapusAnagram" class="btnKontrolAnagram btnHapusAnagram">HAPUS</button>
+            <button id="btnKirimAnagram" class="btnKontrolAnagram btnKirimAnagram">KIRIM</button>
+        </div>
+    </div>
+
+    <!-- Overlay Jawaban Benar -->
+    <div id="overlayBenarAnagram" class="overlayBenar" style="display: none;">
+        <div class="kontenOverlayBenar">
+            <img src="img/ikon-jawaban-benar.png" alt="3 Bintang" class="gambarBintangOverlay">
+            <img src="img/piala.png" alt="Piala" class="gambarPiala">
+
+            <div class="papanHebat">
+                <h1>Hebat!</h1>
+            </div>
+            <div class="papanPesan">
+                <p>Jawaban kamu benar!</p>
+            </div>
+
+            <div class="tombolOverlay">
+                <a href="index.html" class="btnOrenKembali">
+                    <img src="img/ikon-home.png" alt="Home" style="width: 35px; height: 35px;">
+                    Kembali ke Menu
+                </a>
+                <button id="btnSoalSelanjutnyaAnagram" class="btnHijauLanjut">
+                    <img src="img/ikon-selanjutnya.png" alt="Next" style="width: 35px; height: 35px;">
+                    Soal Selanjutnya
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay Jawaban Salah -->
+    <div id="overlaySalahAnagram" class="overlaySalah" style="display: none;">
+        <div class="kontenOverlaySalah">
+            <img src="img/ikon-salah.png" alt="Tanda Seru" class="gambarIkonSalah">
+            <img src="img/jawaban-salah.png" alt="Jawaban Salah" class="gambarBeruang">
+
+            <div class="papanHmm">
+                <h1>Hmm...</h1>
+            </div>
+            <div class="papanPesanSalah">
+                <p>Jawaban kamu kurang tepat</p>
+            </div>
+
+            <div class="tombolOverlaySalah">
+                <button id="btnCobaLagiAnagram" class="btnCobaLagi">
+                    <img src="img/ikon-ulangi.png" alt="Ulangi" style="width: 35px; height: 35px;">
+                    Coba Lagi
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

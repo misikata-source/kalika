@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pilih Permainan - Misi Kata</title>
+    <!-- Memanggil Font Fredoka, Nunito, Baloo 2, dan Chewy -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&family=Baloo+2:wght@700;800&family=Chewy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-pilih-game">
+
+    <!-- Background Utama -->
+    <div class="bg-latar">
+        <img src="img/bg pilih permainan.png" alt="Background Pilih Game">
+    </div>
+
+    <!-- Karakter Anak-anak -->
+    <div class="karakter-anak-pilih">
+        <!-- Perempuan di Kiri -->
+        <img src="img/detektif.perempuan.png" alt="Anak Perempuan" class="ikon-anak-pilih kiri">
+        <!-- Laki-laki di Kanan -->
+        <img src="img/detektif.laki.png" alt="Anak Laki-laki" class="ikon-anak-pilih kanan">
+    </div>
+
+    <!-- Tombol Home -->
+    <a href="index.html" class="btnHomeAtas">
+        <img src="img/ikon-home.png" alt="Home">
+    </a>
+
+    <!-- Skor Bintang -->
+    <div class="skorBintangAtas">
+        <img src="img/ikon-bintang.png" alt="Bintang" class="ikonBintang">
+        <span class="angkaSkor" id="skorTotal">0</span>
+    </div>
+
+    <!-- Papan Judul -->
+    <div class="papanJudulPilih">
+        <h2>Pilih Permainan</h2>
+    </div>
+
+    <!-- Kontainer Utama untuk Kartu -->
+    <div class="kontainerPilihGame">
+        
+        <!-- Kartu 1: Tebak Kata -->
+        <div class="areaKartu kartuKiri">
+            <h3 class="judulKartu">Tebak Kata</h3>
+            <img src="img/ikon-tebak.kata.png" alt="Tebak Kata" class="gambarKartu">
+            <a href="tebak-kata.html" class="btnMainKartu btnOren">▶ Main</a>
+        </div>
+
+        <!-- Kartu 2: Anagram -->
+        <div class="areaKartu kartuTengah">
+            <h3 class="judulKartu">Anagram</h3>
+            <img src="img/ikon-anagram.png" alt="Anagram" class="gambarKartu">
+            <a href="anagram.html" class="btnMainKartu btnHijau">▶ Main</a>
+        </div>
+
+        <!-- Kartu 3: Pasangan Kata -->
+        <div class="areaKartu kartuKanan">
+            <h3 class="judulKartu">Pasangan Kata</h3>
+            <img src="img/ikon-pasangan.kata.png" alt="Pasangan Kata" class="gambarKartu">
+            <a href="pasangan-kata.html" class="btnMainKartu btnUngu">▶ Main</a>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

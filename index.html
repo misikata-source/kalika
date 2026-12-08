@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KALIKA - Halaman Utama</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gambar">
+
+    <!-- Tag Audio untuk Musik Latar -->
+    <audio id="musikLatar" loop>
+        <source src="img/musik-latar.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Background Utama (Gambar Sekolah & Alam) -->
+    <div class="bg-latar">
+        <img src="img/halut.png" alt="Background Sekolah">
+    </div>
+
+            <!-- Karakter Anak-anak -->
+    <div class="karakter-anak">
+        <!-- Perempuan di Kiri -->
+        <img src="img/detektif.perempuan.png" alt="Detektif Perempuan" class="ikon-anak kiri">
+        <!-- Laki-laki di Kanan -->
+        <img src="img/detektif.laki.png" alt="Detektif Laki-laki" class="ikon-anak kanan">
+    </div>
+
+    <!-- Konten Utama di Tengah -->
+    <div class="kontenTengah">
+        
+        <!-- Papan Judul -->
+        <div class="papanJudul">
+            <h1 class="judulGame">KALIKA</h1>
+            <p class="subJudul">JELAJAHI DUNIA, TEMUKAN KATA</p>
+        </div>
+
+        <!-- Tombol Menu -->
+        <div class="menuUtama">
+            
+            <!-- Tombol Mulai -->
+            <a href="pilih-permainan.html" class="btnMenu btnMulai" style="text-decoration: none;" onclick="putarMusik()">
+                <img src="img/ikon-mulai.png" alt="Ikon Mulai" class="ikonMenu">
+                <span>Mulai</span>
+            </a>
+            
+            <!-- Tombol Petunjuk -->
+            <a href="petunjuk.html" class="btnMenu btnPetunjuk" style="text-decoration: none;">
+                <img src="img/ikon-petunjuk.png" alt="Ikon Petunjuk" class="ikonMenu">
+                <span>Petunjuk</span>
+            </a>
+            
+            <!-- Tombol Pengaturan -->
+            <a href="pengaturan.html" class="btnMenu btnPengaturan" style="text-decoration: none;">
+                <img src="img/ikon-pengaturan.png" alt="Ikon Pengaturan" class="ikonMenu">
+                <span>Pengaturan</span>
+            </a>
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
